@@ -1,9 +1,6 @@
 package edu.practice.app;
 
-import edu.practice.model.Car;
-import edu.practice.model.Motorcycle;
-import edu.practice.model.Transport;
-import edu.practice.model.Truck;
+import edu.practice.model.*;
 
 import java.util.Locale;
 
@@ -12,7 +9,8 @@ public class Main {
         Transport[] fleet = {
                 new Car("Toyota"),
                 new Truck("MAN"),
-                new Motorcycle("Honda")
+                new Motorcycle("Honda"),
+                new ElectricCar("Tesla")
         };
 
         printCosts(fleet, 100);
